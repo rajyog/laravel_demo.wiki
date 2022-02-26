@@ -23,6 +23,12 @@ composer create-project laravel/laravel laravel_demo
 cd laravel_demo
 
 
+**Configure database to the .env file**
+
+DB_DATABASE=laravel_demo
+DB_USERNAME=root
+DB_PASSWORD=root
+
 
 
 
