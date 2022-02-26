@@ -1,3 +1,19 @@
-How to create laravel project
+# Some useful CMD commands
+
+**Move one directory to another directory**
+
+H:
+
+**This command list directory names are available in current position**
+
+dir
+
+**Move one directory to another directory**
+
+cd xampp/htdocs
+
+# Laravel CRUD Operation
+
+**How to create laravel project**
 
 composer create-project laravel/laravel laravel_demo
