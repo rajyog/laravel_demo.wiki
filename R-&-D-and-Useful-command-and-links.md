@@ -39,6 +39,11 @@ error_reporting(E_ALL);<br>
 
 php artisan serve
 
+**how to run laravel project without public folder**
+
+Rename server.php in your Laravel root folder to index.php<br>
+Copy the .htaccess file from /public directory to your Laravel root folder.
+
 
 
 
