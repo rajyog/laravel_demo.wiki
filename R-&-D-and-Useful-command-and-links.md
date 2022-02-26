@@ -36,6 +36,7 @@ ini_set('display_startup_errors', '1');<br>
 error_reporting(E_ALL);<br>
 
 **Run Laravel project**
+
 php artisan serve
 
 
