@@ -18,7 +18,7 @@ cd xampp/htdocs
 
 composer create-project laravel/laravel laravel_demo
 
-# Move to the project directory
+**Move to the project directory**
 
 cd laravel_demo
 
