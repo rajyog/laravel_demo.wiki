@@ -33,9 +33,9 @@ DB_PASSWORD=root
 
 **Error reporting block in php**
 
-ini_set('display_errors', '1');
-ini_set('display_startup_errors', '1');
-error_reporting(E_ALL);
+ini_set('display_errors', '1');<br>
+ini_set('display_startup_errors', '1');<br>
+error_reporting(E_ALL);<br>
 
 
 
