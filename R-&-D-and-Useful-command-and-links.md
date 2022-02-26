@@ -25,11 +25,9 @@ cd laravel_demo
 
 **Configure database to the .env file**
 
-DB_DATABASE=laravel_demo
-
-DB_USERNAME=root
-
-DB_PASSWORD=root
+DB_DATABASE=laravel_demo<br>
+DB_USERNAME=root<br>
+DB_PASSWORD=root<br>
 
 **Error reporting block in php**
 
