@@ -80,7 +80,12 @@ Route::get('registration', [CustomAuthController::class, 'registration'])->name(
 Route::post('custom-registration', [CustomAuthController::class, 'customRegistration'])->name('register.custom');<br> 
 Route::get('signout', [CustomAuthController::class, 'signOut'])->name('signout');<br>
 
+
+
+
 https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutorialexample.html
+
+https://www.cloudways.com/blog/create-laravel-blade-layout/
 
 
 
