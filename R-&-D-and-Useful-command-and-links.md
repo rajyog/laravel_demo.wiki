@@ -44,6 +44,13 @@ php artisan serve
 Rename server.php in your Laravel root folder to index.php<br>
 Copy the .htaccess file from /public directory to your Laravel root folder.
 
+**create database in phpmyadmin**
+laravel_demo
+
+Migrate database
+
+php artisan migrate
+
 https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutorialexample.html
 
 
