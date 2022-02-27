@@ -87,6 +87,11 @@ https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutoria
 
 https://www.cloudways.com/blog/create-laravel-blade-layout/
 
+https://www.positronx.io/laravel-custom-authentication-login-and-registration-tutorial/
+
+https://www.positronx.io/php-laravel-crud-operations-mysql-tutorial/
+
+https://www.positronx.io/create-multi-auth-authentication-in-laravel/
 
 
 
