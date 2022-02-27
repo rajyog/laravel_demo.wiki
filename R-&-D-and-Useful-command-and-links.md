@@ -58,10 +58,10 @@ php artisan make:controller CustomAuthController
 
 **After add below namespaces**
 
-use Hash;
-use Session;
-use App\Models\User;
-use Illuminate\Support\Facades\Auth;
+use Hash;<br>
+use Session;<br>
+use App\Models\User;<br>
+use Illuminate\Support\Facades\Auth;<br>
 
 https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutorialexample.html
 
