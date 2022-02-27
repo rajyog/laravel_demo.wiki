@@ -71,12 +71,7 @@ Add controller name in file
 
 use App\Http\Controllers\CustomAuthController;
 
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-*/
-
+**copy below route in web.php file**
 
 Route::get('dashboard', [CustomAuthController::class, 'dashboard']); <br>
 Route::get('login', [CustomAuthController::class, 'index'])->name('login');<br>
