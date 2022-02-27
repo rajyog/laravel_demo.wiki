@@ -45,11 +45,23 @@ Rename server.php in your Laravel root folder to index.php<br>
 Copy the .htaccess file from /public directory to your Laravel root folder.
 
 **create database in phpmyadmin**
+
 laravel_demo
 
-Migrate database
+**Migrate database**
 
 php artisan migrate
+
+**Now create a custom controller**
+
+php artisan make:controller CustomAuthController
+
+**After add below namespaces**
+
+use Hash;
+use Session;
+use App\Models\User;
+use Illuminate\Support\Facades\Auth;
 
 https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutorialexample.html
 
