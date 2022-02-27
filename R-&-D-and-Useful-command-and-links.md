@@ -65,7 +65,28 @@ use Illuminate\Support\Facades\Auth;<br>
 
 Then copy Custom auth controller from file<br>
 
+**Then open routes/web.php file**
+
+Add controller name in file
+
+use App\Http\Controllers\CustomAuthController;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+*/
+
+
+Route::get('dashboard', [CustomAuthController::class, 'dashboard']); <br>
+Route::get('login', [CustomAuthController::class, 'index'])->name('login');<br>
+Route::post('custom-login', [CustomAuthController::class, 'customLogin'])->name('login.custom');<br> 
+Route::get('registration', [CustomAuthController::class, 'registration'])->name('register-user');<br>
+Route::post('custom-registration', [CustomAuthController::class, 'customRegistration'])->name('register.custom');<br> 
+Route::get('signout', [CustomAuthController::class, 'signOut'])->name('signout');<br>
+
 https://www.itsolutionstuff.com/post/laravel-8-multi-auth-authentication-tutorialexample.html
+
 
 
 
