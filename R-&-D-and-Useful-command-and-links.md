@@ -93,6 +93,8 @@ https://www.positronx.io/php-laravel-crud-operations-mysql-tutorial/
 
 https://www.positronx.io/create-multi-auth-authentication-in-laravel/
 
+https://www.tutsmake.com/laravel-8-crud-example-tutorial/
+
 
 
 
